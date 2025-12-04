@@ -1,5 +1,4 @@
-# Ambulance Dispatch System - D795 Performance Assessment
-
+# Ambulance Dispatch System 
 ## Project Overview
 
 Two working prototypes of an automated ambulance dispatch system that selects optimal routes and dispatches ambulances to emergency calls based on priority and travel time.
